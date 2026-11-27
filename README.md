@@ -38,7 +38,6 @@ flowchart LR
 - `index.html`: Example BrightPath website.
 - `style.css`: Example website stylesheet.
 - `docs/IMPLEMENTATION.md`: Step-by-step build, verification, cache update, cost and cleanup walkthrough.
-- `docs/TEST-RESULTS.md`: Fill-in checklist for authentic evidence.
 - `evidence/`: Save **redacted** screenshots here; do not publish tokens or account identifiers.
 
 ## Build and deploy
